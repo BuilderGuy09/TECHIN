@@ -1,0 +1,24 @@
+.title  {
+    width: 600px;
+    height: 35px;
+    background-color: rgb(238, 227, 213);
+    border: 2px solid rgb(238, 219, 194);
+    padding: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.main {
+  width: 600px;
+  height: 35px;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid rgb(238, 219, 194);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border-radius: 8px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 0;
+}

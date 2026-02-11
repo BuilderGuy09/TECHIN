@@ -1,0 +1,48 @@
+.background {
+    width: 2000px;
+    height: 1120px;
+    background-image: url(neon_cat.jpg);
+    background-size: contain;
+
+}
+.yoda {
+    width: 700px;
+    height: 490px;
+    background-image: url(Yoda.png);
+    background-size: 700px 490px;
+    margin-top: 200px;
+}
+.doge {
+    width: 450px;
+    height: 390px;
+    background-image: url(doge.png);
+    background-clip: border-box;
+    margin-left: 1500px;
+    margin-top: 240px;
+}
+.helmet {
+    background-image: url(helmet.png);
+    width: 700px;
+    height: 700px;
+    background-size: 700px 700px;
+    margin-left: 1400px;
+    margin-top: -590px;
+}
+.ufo {
+    background-image: url(ufo.png);
+    width: 550px;
+    height: 400px;
+    background-size: 550px 400px;
+    margin-top: -1200px;
+    margin-left: 550px;
+
+
+}
+.jedi{
+    width: 700px;
+    height: 520px;
+    margin-top: 220px;
+    margin-left: 200px;
+    transform: rotate(45deg);
+
+}

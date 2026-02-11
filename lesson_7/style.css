@@ -1,0 +1,18 @@
+.bun_top {
+    width: 90px;
+    height: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border: 2px solid peru;
+    background-color: peru;
+    box-shadow: 0 10px 0 #c08b3e ;
+   
+}
+.cheese {
+    width: 90px;
+    height: 1px;
+    background-color: #ffd000;
+    border: 1px solid #ffbb00;
+}

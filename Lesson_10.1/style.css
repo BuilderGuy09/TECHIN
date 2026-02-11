@@ -1,0 +1,5 @@
+.header {
+    display: grid;
+    grid-template-rows: 150px px;
+    border: 1px solid black;
+}

@@ -1,0 +1,26 @@
+.container {
+    width: 900px;
+    margin: 100px auto;
+    position: relative;
+}
+
+.text-card {
+    background: white;
+    padding: 0rem 1rem 3rem 1rem;
+    width: 250px;
+    left: 500px;
+    position: absolute;
+    z-index: 1;
+    border: 4px solid #ddd;
+    text-align: right;
+}
+
+.image-card {
+    width: 220px;
+    height: 165px;
+    position: absolute;
+    top: 120px;
+    left: 390px;
+    border: 4px solid #ddd;
+    z-index: 2;
+}
